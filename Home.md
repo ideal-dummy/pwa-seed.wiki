@@ -1,0 +1,14 @@
+This purpose of this repository is to provide a re-usable seed that contains a Full Stack Environment for getting started quickly on a new Progress Web Application. 
+
+The front-end is built off Create the React App. 
+
+The back-end is built with Node & Express.
+
+The end goal is to be able to have a fully setup Stack with a Skeleton Server connected to a front-end client. Complete setup to include patterns relatable to:
+
+* File structure
+* Task Tracking - Research and Discovery Trello / Github
+* Linting - Prettier / eslint / Husky
+* Tests - Research and discovery
+* Styleguide / Storybook
+* Pipelines with Environment Pushes
