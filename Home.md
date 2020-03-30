@@ -1,4 +1,4 @@
-The purpose of this repository is to provide a re-usable seed that contains a Full Stack Environment for getting started quickly with new Progress Web Applications.
+The purpose of this repository is to provide a re-usable seed that contains a Full Stack Environment for getting started quickly with new Progressive Web Applications.
 
 The front-end is built off Create the React App. 
 
